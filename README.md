@@ -50,3 +50,7 @@ Run all cells from beginning to end.
 - Exploratory data analysis
 - Five visualizations
 - Final HTML report
+
+
+## Project Status 
+- project successfully completed
